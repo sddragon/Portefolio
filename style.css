@@ -90,3 +90,12 @@ footer {
   text-align: center;
   padding: 15px 5%;
 }
+
+/* ===== IMAGES DES DOCUMENTS (CV et tableau E5) ===== */
+.document {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 15px auto;
+  border: 1px solid var(--bleu-marine);
+}
